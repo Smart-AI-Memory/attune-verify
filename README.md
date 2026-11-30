@@ -20,6 +20,10 @@ The extra installs `attune-rag[claude]`. Live semantic verification still requir
 appropriate provider authentication. Release checks construct the real adapter
 with network access blocked; they do not make paid model calls.
 
+## Development environment
+
+Use the CPython 3.12 patch in `.python-version` for local development. From the repository root, run `uv venv --seed` to create the environment. The install requirements for the published package are listed in `pyproject.toml`.
+
 ## Quick start
 
 ```python
